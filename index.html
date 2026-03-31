@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2 class="logo">MyNotes</h2>
+    
+    <ul class="menu">
+      <li onclick="loadNotes()">All Notes</li>
+      <li onclick="loadFavorites()">Favorites</li>
+    </ul>
+
+    <button class="new-note-btn" onclick="focusInput()">+ New Note</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <h1 id="pageTitle">All Notes</h1>
+
+    <!-- Input Area -->
+    <div class="note-input">
+      <textarea id="content" placeholder="Write your note..."></textarea>
+      <button onclick="addNote()">Add Note</button>
+    </div>
+
+    <!-- Notes List -->
+    <div class="notes-list" id="notesList">
+      <!-- Notes will come here dynamically -->
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
